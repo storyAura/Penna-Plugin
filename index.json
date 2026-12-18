@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "novelai",
+      "name": { "zh": "NovelAI 出图", "en": "NovelAI" },
+      "author": "storyAura",
+      "repo": "https://github.com/storyAura/Penna-NovelAI",
+      "description": {
+        "zh": "用 NovelAI 出图,带 Anlas 预估、角色提示词和精准参考",
+        "en": "Generate images with NovelAI, with Anlas estimates, character prompts and precise reference"
+      },
+      "program": true
+    },
+    {
+      "id": "nibbles",
+      "name": { "zh": "Nibbles 出图", "en": "Nibbles" },
+      "author": "storyAura",
+      "repo": "https://github.com/storyAura/Penna-Nibbles",
+      "description": {
+        "zh": "用 Nibbles 的模型出图:文生图、图像编辑、画风参考,浏览 Nibbles 画廊",
+        "en": "Generate images with Nibbles: text to image, image editing, style reference and the Nibbles gallery"
+      },
+      "program": true
+    },
+    {
+      "id": "tag-complete",
+      "name": { "zh": "Tag 补全", "en": "Tag Complete" },
+      "author": "storyAura",
+      "repo": "https://github.com/storyAura/Penna-TagComplete",
+      "description": {
+        "zh": "在成稿里补全 Danbooru 通用标签、角色和画师,中文、英文、别名都能唤出",
+        "en": "Autocomplete Danbooru tags, characters and artists in the draft, by Chinese, English or alias"
+      },
+      "program": true
+    },
+    {
+      "id": "snapref",
+      "name": { "zh": "SnapRef 角色参考", "en": "SnapRef Character Reference" },
+      "author": "storyAura",
+      "repo": "https://github.com/storyAura/Penna-SnapRef",
+      "description": {
+        "zh": "照参考图画角色:带 SnapRef Moss 工作流,侧栏放参考图、调参考强度和保真度",
+        "en": "Draw a character from reference images with the SnapRef Moss workflow, with strength and fidelity controls"
+      },
+      "program": false
+    }
+  ]
+}

@@ -12,6 +12,7 @@ The plugin directory for [Penna](https://github.com/storyAura/Penna). **Settings
 | [Nibbles](https://github.com/storyAura/Penna-Nibbles) | storyAura | Generate images with Nibbles: text to image, image editing, style reference and the Nibbles gallery | Yes |
 | [Tag Complete](https://github.com/storyAura/Penna-TagComplete) | storyAura | Autocomplete Danbooru tags, characters and artists in the draft, by Chinese, English or alias | Yes |
 | [SnapRef Character Reference](https://github.com/storyAura/Penna-SnapRef) | storyAura | Draw a character from reference images with the SnapRef Moss workflow, with strength and fidelity controls | No |
+| [Updream](https://github.com/GitKUMA/Penna-Updream) | GitKUMA | Generate images using the Updream CLI with live model choices and ordered references. Generation costs credits. | Yes |
 
 Plugins with a program run that program on your computer; Penna lists the permissions they request before installing.
 

@@ -44,6 +44,17 @@
         "en": "Draw a character from reference images with the SnapRef Moss workflow, with strength and fidelity controls"
       },
       "program": false
+    },
+    {
+      "id": "updream",
+      "name": { "zh": "Updream", "en": "Updream" },
+      "author": "GitKUMA",
+      "repo": "https://github.com/GitKUMA/Penna-Updream",
+      "description": {
+        "zh": "用 Updream 官方 CLI 出图，支持动态型号和按顺序上传参考图，生成消耗积分",
+        "en": "Generate images using the Updream CLI with live model choices and ordered references. Generation costs credits."
+      },
+      "program": true
     }
   ]
 }

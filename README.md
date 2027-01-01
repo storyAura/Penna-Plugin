@@ -12,6 +12,7 @@
 | [Nibbles 出图](https://github.com/storyAura/Penna-Nibbles) | storyAura | 用 Nibbles 的模型出图:文生图、图像编辑、画风参考,浏览 Nibbles 画廊 | 是 |
 | [Tag 补全](https://github.com/storyAura/Penna-TagComplete) | storyAura | 在成稿里补全 Danbooru 通用标签、角色和画师,中文、英文、别名都能唤出 | 是 |
 | [SnapRef 角色参考](https://github.com/storyAura/Penna-SnapRef) | storyAura | 照参考图画角色:带 SnapRef Moss 工作流,侧栏放参考图、调参考强度和保真度 | 否 |
+| [连接电脑 ComfyUI](https://github.com/storyAura/Penna-ComfyLink) | storyAura | 手机用同一网络里电脑上的 ComfyUI 出图,电脑和手机都要安装,用配对码连接 | 是 |
 
 「带程序」的插件会在本机运行它自带的程序,安装前 Penna 会列出它请求的权限。
 

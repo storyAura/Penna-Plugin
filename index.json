@@ -44,6 +44,17 @@
         "en": "Draw a character from reference images with the SnapRef Moss workflow, with strength and fidelity controls"
       },
       "program": false
+    },
+    {
+      "id": "comfy-link",
+      "name": { "zh": "连接电脑 ComfyUI", "en": "ComfyUI Link" },
+      "author": "storyAura",
+      "repo": "https://github.com/storyAura/Penna-ComfyLink",
+      "description": {
+        "zh": "手机用同一网络里电脑上的 ComfyUI 出图,电脑和手机都要安装,用配对码连接",
+        "en": "Generate images on your phone with the ComfyUI on a computer in the same network; install on both and pair with a code"
+      },
+      "program": true
     }
   ]
 }
